@@ -9,32 +9,35 @@
 - 커밋 작성자: `taesang <power7865@gmail.com>`.
 
 ## 1. 새로 공부한 파일 찾기
-살펴볼 곳 (재귀 탐색 시 `.venv`, `.git`, `__pycache__`, `data`, `outputs`, `chroma_db`, `node_modules`는 건너뛴다):
+살펴볼 곳 (재귀 탐색 시 `.venv`, `.git`, `__pycache__`, `.ipynb_checkpoints`, `data`, `outputs`, `chroma_db`, `node_modules`는 건너뛴다):
 - config 각 과목의 `sources` 폴더 (`~` = `C:\Users\power`)
-- `C:\` 최상위 폴더 전체와 `~\Downloads`, `~\Documents` (새 강의 폴더가 생겼는지 확인)
+- `C:\` 최상위 폴더 목록 (새 폴더가 생겼는지 확인)
 
-올릴 후보는 아래 조건을 모두 만족하는 파일이다.
-- 확장자 `.ipynb` 또는 `.sql`, 크기 0보다 큼
-- 이름이 `N장M강 …`(예: `3장1강 RAG 시스템 구현 실습문제.ipynb`, `1장 2강 …`도 포함) 또는 `prac…`로 시작
-- 이름에 `답지`, `답안`, `정답`, `복사본`이 없음
-- 팀 프로젝트 저장소 폴더(예: `Documents\human-action-classification`, `steel-plate-fault-classification`)의 파일이 아님
+**제외**: config `other_repo_folders`의 폴더(자기 GitHub 저장소가 따로 있는 프로젝트. `C:\Code-Study-TIL`은 별도 작업에서 처리), 시스템 폴더(Windows, Program Files 등).
+
+올릴 후보: 확장자 `.ipynb` 또는 `.sql`, 크기 0보다 큼, 이름에 `답지`·`답안`·`정답`·`복사본`이 없고 `Untitled`로 시작하지 않는 파일.
+- 이름이 `N장M강 …`(예: `3장1강 RAG 시스템 구현 실습문제.ipynb`, `1장 2강 …`) → **강의**
+- 이름이 `prac`으로 시작 → **데일리 실습**
+- 그 밖의 노트북 → **추가 실습** (`.sql`은 강의 형식일 때만)
 
 판정:
-- **새 파일**: manifest의 `src`에 없고, 같은 과목에 같은 강(장·강·제목)이 아직 없으면 추가.
+- **새 파일**: manifest의 `src`에 없고, 같은 과목에 같은 강(장·강·제목)이나 같은 이름의 추가 실습이 아직 없으면 추가.
 - **고친 파일**: manifest에 있는 `src`인데 크기가 달라졌으면 저장소 사본을 새 내용으로 바꾸고 manifest의 `size`를 갱신.
 - 같은 강의 사본이 여러 개면(`(1)`, Downloads 사본 등) 과목 폴더에 있는 것 중 가장 큰 파일 하나만. `-과제제출` 사본이 있으면 그것을 우선.
-- Downloads의 강의 파일은 이미 있는 과목 중 제목이 맞는 곳에 넣는다. 맞는 과목이 없고 과목 폴더 사본도 없으면 넣지 않는다.
+- `~\Downloads`는 강의 파일만 본다: 이미 있는 과목 중 제목이 맞는 곳에 그 강이 없을 때만 넣는다.
 
-## 2. 새 강의(과목) 처리
-`C:\` 최상위에 config 어느 과목의 `sources`에도 없는 폴더가 있고, 그 안에 최근 14일 안에 수정된 강의 노트북이 있으면 새 과목으로 본다.
+## 2. 새 폴더 → 새 과목
+`C:\` 최상위에 config `known_root_folders`에도, 과목 `sources`에도, `other_repo_folders`에도 없는 폴더가 생겼고 그 안에 노트북이 있으면 새 과목으로 만든다.
+- 단, 그 폴더에 `.git`이 있고 원격(remote)이 다른 GitHub 저장소를 가리키면 별도 프로젝트이므로 올리지 않고 보고만 한다.
 - 번호는 마지막 과목 다음 번호(`14_…`, `15_…`), 폴더 이름은 `번호_한글주제`(공백 없이 `_`).
-- 노트북 제목과 첫 마크다운 셀을 보고 `title`, `short`, `topics`, `story`를 기존 과목과 같은 말투로 짓는다. `section`은 기존 구분(기초 다지기 / 머신러닝 / 딥러닝 / LLM·AI 응용) 중 맞는 것, 없으면 새로 만든다.
-- config `modules` 끝에 추가하고 `sources`에 그 폴더를 넣는다.
+- 노트북 제목과 첫 마크다운 셀을 보고 `title`, `short`, `topics`, `story`를 기존 과목과 같은 말투로 짓는다. `section`은 기존 구분(기초 다지기 / 머신러닝 / 딥러닝 / LLM·AI 응용) 중 맞는 것, 없으면 새로 만든다. `period`는 첫 파일 날짜부터.
+- config `modules` 끝에 추가하고, `sources`에 그 폴더를, `known_root_folders`에 폴더 이름을 넣는다.
+- 노트북이 없는 새 폴더는 `known_root_folders`에 넣지 말고 그대로 둔다(나중에 노트북이 생기면 그때 과목으로).
 
 ## 3. 저장소에 배치하는 규칙
 - 강의: `과목/NN-M_제목.확장자` (예: `02-1_변수와 동적타이핑.ipynb`). 제목에서 `실습문제`/`실습파일`, `(1)`, `-과제제출`을 떼고 `_`와 연속 공백은 한 칸 공백으로.
 - 데일리 실습: `과목/daily_prac/prac_MM-DD.ipynb` (이름의 날짜, 없으면 파일 수정일). 같은 날짜가 이미 있으면 `_b`, `_c`.
-- 그 밖에 직접 만든 실습 노트북은 올리지 않는다(애매하면 건너뛰고 보고만).
+- 추가 실습: `과목/추가실습/원래이름.ipynb` (`kind: extra`, `ltitle`은 확장자 뺀 이름).
 - manifest 항목: `module, kind(lec/prac/extra), date, dest, size, src` (+강의는 `ch, lec, ltitle`). `src`는 `C:\Users\power\`를 `~\`로 줄여 적는다.
 - `date`는 파일 수정일(한국 시간)이고, 연도가 config `year`와 같으면 `MM-DD`, 다르면 `YYYY-MM-DD`.
 - 새 파일이 들어간 과목은 config `period`의 끝 날짜를 그 날짜로 늘린다(`MM.DD` 또는 `YYYY.MM.DD`).
