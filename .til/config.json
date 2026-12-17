@@ -1,0 +1,257 @@
+{
+ "year": 2026,
+ "author": {
+  "name": "taesang",
+  "email": "power7865@gmail.com"
+ },
+ "repo": "taetae-park/AI-DataScience-TIL",
+ "sub_labels": {
+  "1_SQL기초": "SQL 기초",
+  "2_쿼리튜닝_심화": "쿼리 튜닝 심화",
+  "1_데이터전처리": "데이터 전처리(Pandas)",
+  "2_기초통계": "기초 통계",
+  "1_통계검정_AB테스트": "통계 검정과 A/B 테스트",
+  "2_그로스분석": "그로스 분석"
+ },
+ "modules": [
+  {
+   "id": "01_Python기초",
+   "title": "Python 기초",
+   "short": "Python 기초",
+   "section": "기초 다지기",
+   "topics": "변수·자료형부터 함수, 클로저·데코레이터, 예외처리, 클래스·상속, 표준 라이브러리, uv 의존성 관리까지",
+   "story": "처음으로 코드를 짜기 시작한 시기. 문법을 손에 익히는 데 집중했습니다.",
+   "period": [
+    "08.11",
+    "08.18"
+   ],
+   "sources": [
+    "~\\Downloads",
+    "C:\\first-project"
+   ]
+  },
+  {
+   "id": "02_SQL",
+   "title": "SQL과 데이터베이스",
+   "short": "SQL",
+   "section": "기초 다지기",
+   "topics": "테이블 설계·ERD, SELECT·집계·JOIN·서브쿼리 → (심화) 인덱스, 실행계획(EXPLAIN), CTE, 윈도우 함수, 쿼리 재작성",
+   "story": "8월에 기초 문법을, 9월에 인덱스와 실행계획을 다루는 튜닝 과정을 공부했습니다.",
+   "period": [
+    "08.19",
+    "09.14"
+   ],
+   "sources": [
+    "~\\Downloads",
+    "C:\\first-project"
+   ],
+   "gantt": [
+    [
+     "SQL 기초",
+     "08.19",
+     "08.21"
+    ],
+    [
+     "SQL 튜닝 심화",
+     "09.09",
+     "09.14"
+    ]
+   ]
+  },
+  {
+   "id": "03_데이터전처리_기초통계",
+   "title": "데이터 전처리·시각화와 기초 통계",
+   "short": "데이터 전처리·기초 통계",
+   "section": "기초 다지기",
+   "topics": "Pandas 결합·집계·정렬, EDA, 결측치·이상치·중복 처리 / 기술통계, 확률분포, 표본분포와 중심극한정리, 상관분석, 단순 선형회귀",
+   "story": "Pandas로 데이터를 다루기 시작하고, 통계의 기초 개념을 함께 익혔습니다. 이 시기에 부동산 EDA 팀 프로젝트를 진행했습니다.",
+   "period": [
+    "08.24",
+    "09.02"
+   ],
+   "sources": [
+    "C:\\data-process-visualization",
+    "C:\\first-project"
+   ]
+  },
+  {
+   "id": "04_머신러닝기초",
+   "title": "머신러닝 기초",
+   "short": "머신러닝 기초",
+   "section": "머신러닝",
+   "topics": "EDA와 전처리, 선형·로지스틱 회귀, 분류 평가지표, 결정트리와 앙상블, 군집화, 차원축소 + 고객 구매 데이터 분석 과제(Part1~5)",
+   "story": "처음으로 모델을 학습시키고 평가해 본 단계입니다.",
+   "period": [
+    "09.02",
+    "09.18"
+   ],
+   "sources": [
+    "C:\\ml"
+   ]
+  },
+  {
+   "id": "05_통계검정_AB테스트_그로스분석",
+   "title": "통계 검정·A/B 테스트·그로스 분석",
+   "short": "통계 검정·그로스 분석",
+   "section": "머신러닝",
+   "topics": "가설검정, t검정·ANOVA·카이제곱, 검정력·MDE / AARRR, 퍼널·코호트 리텐션, A/B 테스트 설계와 오류 식별",
+   "story": "통계를 실제 비즈니스 지표 해석에 쓰는 법을 배웠습니다.",
+   "period": [
+    "09.14",
+    "09.29"
+   ],
+   "sources": [
+    "C:\\first-project"
+   ]
+  },
+  {
+   "id": "06_머신러닝심화",
+   "title": "머신러닝 심화",
+   "short": "머신러닝 심화",
+   "section": "머신러닝",
+   "topics": "문제 유형별 데이터 분리·평가지표, 시계열 정상성·예측(+Streamlit 앱), 편향-분산·학습곡선, 규제, 불균형 데이터, 교차검증과 누수 방지, 배깅·부스팅·SHAP, 하이퍼파라미터 튜닝",
+   "story": "모델을 \"잘 쓰는 법\"과 \"믿을 수 있게 검증하는 법\"을 공부했습니다. 직후 강판 결함 분류 팀 프로젝트에 적용했습니다.",
+   "period": [
+    "09.23",
+    "10.14"
+   ],
+   "sources": [
+    "C:\\ml2"
+   ]
+  },
+  {
+   "id": "07_딥러닝수학",
+   "title": "딥러닝을 위한 수학",
+   "short": "딥러닝 수학",
+   "section": "딥러닝",
+   "topics": "벡터·행렬, 선형 변환, Likelihood·MLE, MSE와 Cross-Entropy, 미분과 Gradient, Chain Rule과 역전파, 경사하강법",
+   "story": "딥러닝에 들어가기 전에 수식을 직접 코드로 옮겨 보며 원리를 다졌습니다.",
+   "period": [
+    "10.20",
+    "10.29"
+   ],
+   "sources": [
+    "C:\\math"
+   ]
+  },
+  {
+   "id": "08_딥러닝",
+   "title": "딥러닝",
+   "short": "딥러닝",
+   "section": "딥러닝",
+   "topics": "DNN·활성화 함수, 역전파와 기울기 문제, 최적화, CNN, RNN·LSTM, Attention, Transformer, 일반화·학습 안정화, Loss 진단, 전이학습",
+   "story": "신경망 구조를 하나씩 직접 구현하고 학습 상태를 진단하는 법을 익혔습니다.",
+   "period": [
+    "10.28",
+    "11.12"
+   ],
+   "sources": [
+    "C:\\DL"
+   ]
+  },
+  {
+   "id": "09_데이터수집",
+   "title": "데이터 수집과 정제",
+   "short": "데이터 수집",
+   "section": "LLM·AI 응용",
+   "topics": "HTML·JSON 구조, 데이터 추출·저장, API 수집, 웹 크롤링, 수집 데이터 품질 확인과 정제",
+   "story": "분석에 쓸 데이터를 직접 모으는 단계입니다.",
+   "period": [
+    "11.04",
+    "11.18"
+   ],
+   "sources": [
+    "C:\\data_collection"
+   ]
+  },
+  {
+   "id": "10_텍스트분석_LLM",
+   "title": "텍스트 분석과 LLM 활용",
+   "short": "텍스트 분석·LLM",
+   "section": "LLM·AI 응용",
+   "topics": "텍스트 전처리, TF-IDF, 임베딩과 의미 유사도, 임베딩 검색 / LLM 개념, 프롬프트 설계, LLM API, 구조화된 출력, LLM 워크플로우와 평가",
+   "story": "전통적인 텍스트 분석에서 LLM 활용으로 넘어간 시기입니다.",
+   "period": [
+    "11.09",
+    "11.18"
+   ],
+   "sources": [
+    "C:\\Text_analysis",
+    "C:\\data_collection"
+   ]
+  },
+  {
+   "id": "11_이미지분석_CV",
+   "title": "이미지 분석(Computer Vision)과 VLM",
+   "short": "이미지 분석·VLM",
+   "section": "LLM·AI 응용",
+   "topics": "이미지 데이터 구조·전처리, CNN과 사전학습 모델, 이미지 분류, 객체 탐지·세그멘테이션과 평가, 오류 분석, 이미지 임베딩·군집화, VLM",
+   "story": "배운 내용을 바로 인간 행동 분류 팀 프로젝트(Test Macro F1 0.938)로 이어갔습니다.",
+   "period": [
+    "11.18",
+    "11.26"
+   ],
+   "sources": [
+    "C:\\image_analysis",
+    "~\\cv_project_2"
+   ]
+  },
+  {
+   "id": "12_RAG_추천시스템",
+   "title": "RAG와 추천 시스템",
+   "short": "RAG·추천 시스템",
+   "section": "LLM·AI 응용",
+   "topics": "RAG 구조, 문서 전처리·청킹, Vector DB와 의미 검색, 검색 품질 개선, RAG 구현과 평가, 추천 시스템 기초, 콘텐츠 기반 추천, (참고) GraphRAG",
+   "story": "LLM에 외부 지식을 붙이는 방법을 공부했습니다.",
+   "period": [
+    "12.09",
+    "12.16"
+   ],
+   "sources": [
+    "C:\\Agent1"
+   ]
+  },
+  {
+   "id": "13_AI_Agent_MCP",
+   "title": "AI Agent와 MCP",
+   "short": "AI Agent·MCP",
+   "section": "LLM·AI 응용",
+   "topics": "AI Agent 개념, Agent 구조와 업무 흐름 설계, Tool Calling, MCP 구조와 외부 도구 연동, 단일 Agent 업무 자동화, 실행 결과 검증과 개선",
+   "story": "가장 최근에 공부한 내용입니다. LLM이 도구를 쓰며 일을 하도록 만드는 법을 배웠습니다.",
+   "period": [
+    "12.15",
+    "12.16"
+   ],
+   "sources": [
+    "C:\\Agent2_MCP"
+   ]
+  }
+ ],
+ "projects_gantt": [
+  [
+   "부동산 EDA (팀)",
+   "08.27",
+   "09.01"
+  ],
+  [
+   "SNP 품종 판별 (개인)",
+   "09.08",
+   "09.30"
+  ],
+  [
+   "강판 결함 분류 (팀)",
+   "10.14",
+   "10.20"
+  ],
+  [
+   "TFT 운·실력 분석 (개인)",
+   "11.12",
+   "12.16"
+  ],
+  [
+   "인간 행동 분류 (팀)",
+   "11.26",
+   "12.07"
+  ]
+ ]
+}
