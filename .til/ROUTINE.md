@@ -13,7 +13,7 @@
 - config 각 과목의 `sources` 폴더 (`~` = `C:\Users\power`)
 - `C:\` 최상위 폴더 목록 (새 폴더가 생겼는지 확인)
 
-**제외**: config `other_repo_folders`의 폴더(자기 GitHub 저장소가 따로 있는 프로젝트. `C:\Code-Study-TIL`은 별도 작업에서 처리), 시스템 폴더(Windows, Program Files 등).
+**제외**: config `other_repo_folders`의 폴더(자기 GitHub 저장소가 따로 있는 프로젝트. `C:\Code-Study-TIL`은 코딩 스터디 흐름에서 직접 올라가므로 읽지도 올리지도 않음), 시스템 폴더(Windows, Program Files 등).
 
 올릴 후보: 확장자 `.ipynb` 또는 `.sql`, 크기 0보다 큼, 이름에 `답지`·`답안`·`정답`·`복사본`이 없고 `Untitled`로 시작하지 않는 파일.
 - 이름이 `N장M강 …`(예: `3장1강 RAG 시스템 구현 실습문제.ipynb`, `1장 2강 …`) → **강의**
