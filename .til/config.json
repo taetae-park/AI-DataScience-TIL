@@ -220,7 +220,7 @@
    "story": "가장 최근에 공부한 내용입니다. LLM이 도구를 쓰며 일을 하도록 만드는 법을 배웠습니다.",
    "period": [
     "12.15",
-    "12.16"
+    "12.17"
    ],
    "sources": [
     "C:\\Agent2_MCP"
@@ -303,5 +303,5 @@
   "C:\\steel-plate-fault-classification": "takkoyakki143/steel-plate-fault-classification",
   "~\\Documents\\human-action-classification": "takkoyakki143/human-action-classification"
  },
- "last_run": "2026-12-17T12:05:00+09:00"
+ "last_run": "2026-12-17T17:50:00+09:00"
 }

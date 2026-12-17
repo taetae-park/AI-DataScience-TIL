@@ -2255,7 +2255,7 @@
   "kind": "lec",
   "date": "12-15",
   "dest": "13_AI_Agent_MCP/01-2_Agent 구조와 업무 흐름 설계.ipynb",
-  "size": 48252,
+  "size": 48294,
   "src": "C:\\Agent2_MCP\\1장2강 Agent 구조와 업무 흐름 설계 실습문제.ipynb",
   "ch": 1,
   "lec": 2,
@@ -2326,5 +2326,23 @@
   "ch": 4,
   "lec": 2,
   "ltitle": "Agent 실행 결과 검증과 개선"
+ },
+ {
+  "module": "13_AI_Agent_MCP",
+  "kind": "extra",
+  "date": "12-17",
+  "dest": "13_AI_Agent_MCP/추가실습/notebook.ipynb",
+  "size": 27043,
+  "src": "C:\\Agent2_MCP\\notebook.ipynb",
+  "ltitle": "notebook"
+ },
+ {
+  "module": "13_AI_Agent_MCP",
+  "kind": "extra",
+  "date": "12-17",
+  "dest": "13_AI_Agent_MCP/추가실습/notebook2.ipynb",
+  "size": 19771,
+  "src": "C:\\Agent2_MCP\\notebook2.ipynb",
+  "ltitle": "notebook2"
  }
 ]
