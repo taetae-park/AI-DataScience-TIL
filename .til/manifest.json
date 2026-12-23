@@ -2244,7 +2244,7 @@
   "kind": "lec",
   "date": "12-15",
   "dest": "13_AI_Agent_MCP/01-1_AI Agent의 개념과 활용.ipynb",
-  "size": 30498,
+  "size": 42763,
   "src": "C:\\Agent2_MCP\\1장1강 AI Agent의 개념과 활용 실습문제.ipynb",
   "ch": 1,
   "lec": 1,
@@ -2266,7 +2266,7 @@
   "kind": "lec",
   "date": "12-15",
   "dest": "13_AI_Agent_MCP/02-1_Tool Calling의 개념과 구조.ipynb",
-  "size": 40152,
+  "size": 59498,
   "src": "C:\\Agent2_MCP\\2장1강 Tool Calling의 개념과 구조 실습문제.ipynb",
   "ch": 2,
   "lec": 1,
@@ -2277,7 +2277,7 @@
   "kind": "lec",
   "date": "12-15",
   "dest": "13_AI_Agent_MCP/02-2_Tool Calling을 활용한 데이터 연동.ipynb",
-  "size": 42037,
+  "size": 63280,
   "src": "C:\\Agent2_MCP\\2장2강 Tool Calling을 활용한 데이터 연동 실습문제.ipynb",
   "ch": 2,
   "lec": 2,
@@ -2299,7 +2299,7 @@
   "kind": "lec",
   "date": "12-15",
   "dest": "13_AI_Agent_MCP/03-2_MCP를 활용한 외부 도구 연동.ipynb",
-  "size": 35533,
+  "size": 52723,
   "src": "C:\\Agent2_MCP\\3장2강 MCP를 활용한 외부 도구 연동 실습문제.ipynb",
   "ch": 3,
   "lec": 2,
@@ -2344,5 +2344,14 @@
   "size": 19771,
   "src": "C:\\Agent2_MCP\\notebook2.ipynb",
   "ltitle": "notebook2"
+ },
+ {
+  "module": "13_AI_Agent_MCP",
+  "kind": "extra",
+  "date": "12-21",
+  "dest": "13_AI_Agent_MCP/추가실습/notebook3.ipynb",
+  "size": 8681,
+  "src": "C:\\Agent2_MCP\\notebook3.ipynb",
+  "ltitle": "notebook3"
  }
 ]
